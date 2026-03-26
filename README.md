@@ -2,6 +2,8 @@
 
 A library of AI-augmented skills for engineering leaders. Each skill is a structured prompt designed for use as a Claude runtime skill, but readable and adaptable enough to use with any AI assistant.
 
+![Description of the image](./assets/Gemini_Generated_Image_qxk90fqxk90fqxk9.png)
+
 ## What this is
 
 Engineering leadership (or leadership of all kinds) involves a lot of structured thinking and writing — performance reviews, org design, stakeholder communications, hiring decisions, coaching conversations. Most of this work follows patterns that benefit from consistency, but the patterns live in people's heads rather than in reusable tools.
