@@ -72,6 +72,9 @@ Each skill encodes this kind of domain-specific judgment. See the `tests/` direc
 | [Performance & Feedback](./skills/performance-feedback/) | Reviews, calibration, feedback conversations, PIPs |
 | [Team Communications](./skills/team-comms/) | Announcements, departure messages, org changes, sensitive comms |
 | [Critical Analysis](./skills/critical-analysis/) | Steel man synthesis, proposal assessment, comparative analysis |
+| [Incident Post-Mortems](./skills/incident-post-mortems/) | Blameless post-mortems, incident comms, learning reviews, action item quality |
+| [Strategy Crafting](./skills/strategy-crafting/) | Diagnosis, guiding policy, coherent actions — with challenge and pressure-testing |
+| [Technical Strategy & Vision](./skills/technical-strategy-vision/) | Technical vision, technical strategy, architecture principles, alignment reviews |
 
 Additional skills are planned for org design, 1:1s and coaching, hiring, and stakeholder management. See [ROADMAP.md](./ROADMAP.md) for details and priority order.
 

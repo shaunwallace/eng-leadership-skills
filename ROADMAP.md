@@ -2,8 +2,9 @@
 
 ## Current state (v0.1.0)
 
-Three complete skills (performance-feedback, team-comms, critical-analysis)
-and four planned skills (org-design, one-on-ones, hiring, stakeholder-mgmt).
+Six complete skills (performance-feedback, team-comms, critical-analysis,
+incident-post-mortems, strategy-crafting, technical-strategy-vision) and four
+planned skills (org-design, one-on-ones, hiring, stakeholder-mgmt).
 
 Each complete skill has a SKILL.md, test cases with sample inputs and
 expected output characteristics, and a CHANGELOG. The repo has installation
